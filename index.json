@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "glossaries": [
+    {
+      "name": "MapleStory Worlds — General",
+      "game": "MapleStory Worlds",
+      "languages": ["Korean", "Japanese", "English", "Traditional Chinese", "Simplified Chinese"],
+      "entry_count": 6,
+      "author": "dodooodo",
+      "raw_url": "https://raw.githubusercontent.com/dodooodo/msw-glossary/main/glossaries/maplestory-worlds/kr-zh-hant.json"
+    }
+  ]
+}

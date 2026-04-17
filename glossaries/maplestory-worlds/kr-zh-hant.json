@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "terms": {
+        "Traditional Chinese": "雙弩槍",
+        "Korean": "듀얼 보우건"
+      },
+      "match_mode": "exact",
+      "notes": ""
+    },
+    {
+      "terms": {
+        "Traditional Chinese": "捲軸",
+        "Korean": "주문서"
+      },
+      "match_mode": "exact",
+      "notes": ""
+    },
+    {
+      "terms": {
+        "Traditional Chinese": "攻擊力",
+        "Korean": "공격력"
+      },
+      "match_mode": "exact",
+      "notes": ""
+    },
+    {
+      "terms": {
+        "Traditional Chinese": "防具",
+        "Korean": "방어구"
+      },
+      "match_mode": "exact",
+      "notes": ""
+    },
+    {
+      "terms": {
+        "Traditional Chinese": "消耗品",
+        "Korean": "소비아이템"
+      },
+      "match_mode": "exact",
+      "notes": ""
+    },
+    {
+      "terms": {
+        "Traditional Chinese": "劍士",
+        "Korean": "전사"
+      },
+      "match_mode": "exact",
+      "notes": ""
+    }
+  ]
+}
